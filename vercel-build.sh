@@ -15,6 +15,18 @@ rustup target add wasm32-unknown-unknown
 rustup toolchain install nightly --profile minimal --component rust-src --target wasm32-unknown-unknown
 rustup component add rust-src --toolchain nightly
 
+echo "==> Installing the Scramjet WASM toolchain"
+mkdir -p .cf-binaryen
+curl -fLsS https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux.tar.gz -o /tmp/anura-binaryen.tar.gz
+tar -xzf /tmp/anura-binaryen.tar.gz -C .cf-binaryen --strip-components=1
+export PATH="$PWD/.cf-binaryen/bin:$HOME/.cargo/bin:$PATH"
+export CARGO_BUILD_JOBS=2
+cargo +stable install --locked wasm-bindgen-cli --version 0.2.105 --jobs 2
+cargo +stable install --locked wasm-snip --version 0.4.0 --jobs 2
+wasm-bindgen --version
+wasm-opt --version
+wasm-snip --version
+
 echo "==> Preparing build utilities"
 mkdir -p .cf-bin
 cat > .cf-bin/uuidgen <<'UUIDGEN'
