@@ -1,0 +1,1500 @@
+14:08:26.011 Running build in Washington, D.C., USA (East) – iad1
+14:08:26.012 Build machine configuration: 2 cores, 8 GB
+14:08:26.132 Cloning github.com/xk234/anura (Branch: main, Commit: 69f90fd)
+14:08:26.133 Previous build caches not available.
+14:08:45.168 Cloning completed: 19.036s
+14:08:46.158 Running "vercel build"
+14:08:46.170 Vercel CLI 68.0.0
+14:08:47.154 Running "install" command: `npm ci`...
+14:08:47.933 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:08:50.387 npm warn deprecated sourcemap-codec@1.4.8: Please use @jridgewell/sourcemap-codec instead
+14:08:51.453 npm warn deprecated source-map@0.8.0-beta.0: The work that was done in this beta branch won't be included in future versions
+14:08:52.169 npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+14:09:44.717 
+14:09:44.717 added 685 packages, and audited 686 packages in 57s
+14:09:44.718 
+14:09:44.718 208 packages are looking for funding
+14:09:44.718   run `npm fund` for details
+14:09:44.977 
+14:09:44.978 38 vulnerabilities (4 low, 17 moderate, 16 high, 1 critical)
+14:09:44.978 
+14:09:44.978 To address issues that do not require attention, run:
+14:09:44.978   npm audit fix
+14:09:44.979 
+14:09:44.979 To address all issues (including breaking changes), run:
+14:09:44.979   npm audit fix --force
+14:09:44.979 
+14:09:44.979 Run `npm audit` for details.
+14:09:45.176 ==> Installing native WebAssembly build tools
+14:09:45.347 Failed to set locale, defaulting to C.UTF-8
+14:09:46.193 Amazon Linux 2023 repository                    141 MB/s |  91 MB     00:00    
+14:10:04.589 Amazon Linux 2023 SPAL repository                44 MB/s |  14 MB     00:00    
+14:10:07.607 Last metadata expiration check: 0:00:03 ago on Tue Dec  1 21:10:04 2026.
+14:10:09.516 Dependencies resolved.
+14:10:09.578 ================================================================================
+14:10:09.578  Package                    Arch    Version                  Repository    Size
+14:10:09.579 ================================================================================
+14:10:09.579 Installing:
+14:10:09.579  clang                      x86_64  15.0.7-3.amzn2023.0.4    amazonlinux   68 k
+14:10:09.579  jq                         x86_64  1.8.1-60.amzn2023        amazonlinux  215 k
+14:10:09.579  lld                        x86_64  15.0.7-3.amzn2023.0.1    amazonlinux   25 k
+14:10:09.579  wget                       x86_64  1.21.3-1.amzn2023.0.5    amazonlinux  778 k
+14:10:09.579 Installing dependencies:
+14:10:09.580  clang-libs                 x86_64  15.0.7-3.amzn2023.0.4    amazonlinux   20 M
+14:10:09.580  clang-resource-filesystem  x86_64  15.0.7-3.amzn2023.0.4    amazonlinux  8.9 k
+14:10:09.580  libmetalink                x86_64  0.1.3-14.amzn2023.0.2    amazonlinux   31 k
+14:10:09.580  lld-libs                   x86_64  15.0.7-3.amzn2023.0.1    amazonlinux  1.4 M
+14:10:09.580  llvm                       x86_64  15.0.7-3.amzn2023.0.1    amazonlinux   14 M
+14:10:09.580  oniguruma                  x86_64  6.9.7.1-1.amzn2023.0.2   amazonlinux  216 k
+14:10:09.580 
+14:10:09.580 Transaction Summary
+14:10:09.580 ================================================================================
+14:10:09.580 Install  10 Packages
+14:10:09.580 
+14:10:09.580 Total download size: 36 M
+14:10:09.581 Installed size: 165 M
+14:10:09.581 Downloading Packages:
+14:10:09.708 (1/10): clang-15.0.7-3.amzn2023.0.4.x86_64.rpm  7.4 MB/s |  68 kB     00:00    
+14:10:09.709 (2/10): clang-resource-filesystem-15.0.7-3.amzn 1.1 MB/s | 8.9 kB     00:00    
+14:10:09.717 (3/10): libmetalink-0.1.3-14.amzn2023.0.2.x86_6 4.6 MB/s |  31 kB     00:00    
+14:10:09.719 (4/10): jq-1.8.1-60.amzn2023.x86_64.rpm          20 MB/s | 215 kB     00:00    
+14:10:09.724 (5/10): lld-15.0.7-3.amzn2023.0.1.x86_64.rpm    3.5 MB/s |  25 kB     00:00    
+14:10:09.744 (6/10): lld-libs-15.0.7-3.amzn2023.0.1.x86_64.r  57 MB/s | 1.4 MB     00:00    
+14:10:09.756 (7/10): oniguruma-6.9.7.1-1.amzn2023.0.2.x86_64  19 MB/s | 216 kB     00:00    
+14:10:09.779 (8/10): wget-1.21.3-1.amzn2023.0.5.x86_64.rpm    34 MB/s | 778 kB     00:00    
+14:10:09.845 (9/10): llvm-15.0.7-3.amzn2023.0.1.x86_64.rpm   116 MB/s |  14 MB     00:00    
+14:10:09.898 (10/10): clang-libs-15.0.7-3.amzn2023.0.4.x86_6 101 MB/s |  20 MB     00:00    
+14:10:09.901 --------------------------------------------------------------------------------
+14:10:09.901 Total                                           114 MB/s |  36 MB     00:00     
+14:10:10.215 Running transaction check
+14:10:10.228 Transaction check succeeded.
+14:10:10.229 Running transaction test
+14:10:10.484 Transaction test succeeded.
+14:10:10.484 Running transaction
+14:10:10.734   Preparing        :                                                        1/1 
+14:10:10.756   Installing       : oniguruma-6.9.7.1-1.amzn2023.0.2.x86_64               1/10 
+14:10:10.761   Installing       : lld-libs-15.0.7-3.amzn2023.0.1.x86_64                 2/10 
+14:10:10.763   Installing       : libmetalink-0.1.3-14.amzn2023.0.2.x86_64              3/10 
+14:10:11.097   Installing       : clang-resource-filesystem-15.0.7-3.amzn2023.0.4.x8    4/10 
+14:10:11.104   Installing       : clang-libs-15.0.7-3.amzn2023.0.4.x86_64               5/10 
+14:10:11.132   Installing       : clang-15.0.7-3.amzn2023.0.4.x86_64                    6/10 
+14:10:11.136   Installing       : wget-1.21.3-1.amzn2023.0.5.x86_64                     7/10 
+14:10:11.138   Installing       : lld-15.0.7-3.amzn2023.0.1.x86_64                      8/10 
+14:10:11.152   Running scriptlet: lld-15.0.7-3.amzn2023.0.1.x86_64                      8/10 
+14:10:11.366   Installing       : jq-1.8.1-60.amzn2023.x86_64                           9/10 
+14:10:11.386   Installing       : llvm-15.0.7-3.amzn2023.0.1.x86_64                    10/10 
+14:10:13.197   Running scriptlet: llvm-15.0.7-3.amzn2023.0.1.x86_64                    10/10 
+14:10:13.197   Verifying        : clang-15.0.7-3.amzn2023.0.4.x86_64                    1/10 
+14:10:13.197   Verifying        : clang-libs-15.0.7-3.amzn2023.0.4.x86_64               2/10 
+14:10:13.197   Verifying        : clang-resource-filesystem-15.0.7-3.amzn2023.0.4.x8    3/10 
+14:10:13.197   Verifying        : jq-1.8.1-60.amzn2023.x86_64                           4/10 
+14:10:13.197   Verifying        : libmetalink-0.1.3-14.amzn2023.0.2.x86_64              5/10 
+14:10:13.197   Verifying        : lld-15.0.7-3.amzn2023.0.1.x86_64                      6/10 
+14:10:13.198   Verifying        : lld-libs-15.0.7-3.amzn2023.0.1.x86_64                 7/10 
+14:10:13.198   Verifying        : llvm-15.0.7-3.amzn2023.0.1.x86_64                     8/10 
+14:10:13.198   Verifying        : oniguruma-6.9.7.1-1.amzn2023.0.2.x86_64               9/10 
+14:10:13.374   Verifying        : wget-1.21.3-1.amzn2023.0.5.x86_64                    10/10 
+14:10:13.374 
+14:10:13.374 Installed:
+14:10:13.374   clang-15.0.7-3.amzn2023.0.4.x86_64                                            
+14:10:13.374   clang-libs-15.0.7-3.amzn2023.0.4.x86_64                                       
+14:10:13.374   clang-resource-filesystem-15.0.7-3.amzn2023.0.4.x86_64                        
+14:10:13.374   jq-1.8.1-60.amzn2023.x86_64                                                   
+14:10:13.374   libmetalink-0.1.3-14.amzn2023.0.2.x86_64                                      
+14:10:13.374   lld-15.0.7-3.amzn2023.0.1.x86_64                                              
+14:10:13.374   lld-libs-15.0.7-3.amzn2023.0.1.x86_64                                         
+14:10:13.374   llvm-15.0.7-3.amzn2023.0.1.x86_64                                             
+14:10:13.374   oniguruma-6.9.7.1-1.amzn2023.0.2.x86_64                                       
+14:10:13.374   wget-1.21.3-1.amzn2023.0.5.x86_64                                             
+14:10:13.374 
+14:10:13.374 Complete!
+14:10:13.424 ==> Installing Rust and the WebAssembly target
+14:10:13.458 info: syncing channel updates for stable-x86_64-unknown-linux-gnu
+14:10:13.543 info: latest update on 2026-11-27 for version 1.100.1 (20ddd0171 2026-11-25)
+14:10:13.543 info: downloading 3 components
+14:10:25.184 
+14:10:25.191   stable-x86_64-unknown-linux-gnu installed - rustc 1.100.1 (20ddd0171 2026-11-25)
+14:10:25.191 
+14:10:25.201 info: using existing install for stable-x86_64-unknown-linux-gnu
+14:10:25.202 info: default toolchain set to stable-x86_64-unknown-linux-gnu
+14:10:25.202 
+14:10:25.208   stable-x86_64-unknown-linux-gnu unchanged - rustc 1.100.1 (20ddd0171 2026-11-25)
+14:10:25.209 
+14:10:25.209 info: note that the toolchain 'nightly-x86_64-unknown-linux-gnu' is currently in use (overridden by '/vercel/path0/rust-toolchain.toml')
+14:10:25.214 info: syncing channel updates for nightly-x86_64-unknown-linux-gnu
+14:10:25.344 info: latest update on 2026-12-01 for version 1.102.0-nightly (75a3786af 2026-11-30)
+14:10:25.344 info: downloading 5 components
+14:10:39.670 warn: the missing active toolchain `nightly-x86_64-unknown-linux-gnu` has been auto-installed
+14:10:39.670 warn: auto-installation is deprecated for most `rustup` commands
+14:10:39.670 warn: scripts relying on this behavior in `rustup` may stop working in the future
+14:10:39.670 warn: to install the active toolchain, use `rustup install` instead
+14:10:39.671 warn: see <https://github.com/rust-lang/rustup/issues/4836> for more info
+14:10:39.717 info: component rust-std for target wasm32-unknown-unknown is up to date
+14:10:39.795 info: syncing channel updates for nightly-x86_64-unknown-linux-gnu
+14:10:39.897 info: latest update on 2026-12-01 for version 1.102.0-nightly (75a3786af 2026-11-30)
+14:10:39.917 info: component rust-std for target wasm32-unknown-unknown is up to date
+14:10:39.918 info: downloading component rust-src
+14:10:41.441 
+14:10:41.449   nightly-x86_64-unknown-linux-gnu updated - rustc 1.102.0-nightly (75a3786af 2026-11-30) (from rustc 1.102.0-nightly (75a3786af 2026-11-30))
+14:10:41.449 
+14:10:41.536 info: component rust-src is up to date
+14:10:41.539 ==> Installing the Scramjet WASM toolchain
+14:10:44.581     Updating crates.io index
+14:10:44.620  Downloading crates ...
+14:10:44.650   Downloaded wasm-bindgen-cli v0.2.105
+14:10:44.680   Installing wasm-bindgen-cli v0.2.105
+14:10:44.683     Updating crates.io index
+14:10:45.445     Updating crates.io index
+14:10:45.513  Downloading crates ...
+14:10:45.528   Downloaded anyhow v1.0.100
+14:10:45.537   Downloaded find-msvc-tools v0.1.4
+14:10:45.537   Downloaded proc-macro2 v1.0.103
+14:10:45.538   Downloaded anstream v0.6.21
+14:10:45.540   Downloaded aho-corasick v1.1.3
+14:10:45.549   Downloaded adler2 v2.0.1
+14:10:45.549   Downloaded anstyle-query v1.1.4
+14:10:45.551   Downloaded rustls-webpki v0.103.7
+14:10:45.554   Downloaded ryu v1.0.20
+14:10:45.559   Downloaded shlex v1.3.0
+14:10:45.559   Downloaded threadpool v1.8.1
+14:10:45.559   Downloaded ahash v0.8.12
+14:10:45.561   Downloaded alloc-no-stdlib v2.0.4
+14:10:45.562   Downloaded anstyle v1.0.13
+14:10:45.564   Downloaded alloc-stdlib v0.2.2
+14:10:45.569   Downloaded regex-syntax v0.8.8
+14:10:45.572   Downloaded rustls-pki-types v1.13.0
+14:10:45.576   Downloaded anstyle-parse v0.2.7
+14:10:45.577   Downloaded safemem v0.3.3
+14:10:45.579   Downloaded ascii v1.1.0
+14:10:45.582   Downloaded rustix v1.1.2
+14:10:45.608   Downloaded semver v1.0.27
+14:10:45.610   Downloaded webpki-roots v0.26.11
+14:10:45.610   Downloaded writeable v0.6.1
+14:10:45.612   Downloaded zerotrie v0.2.2
+14:10:45.614   Downloaded serde_core v1.0.228
+14:10:45.616   Downloaded utf8parse v0.2.2
+14:10:45.617   Downloaded yoke-derive v0.8.0
+14:10:45.618   Downloaded sha1_smol v1.0.1
+14:10:45.618   Downloaded smallvec v1.15.1
+14:10:45.620   Downloaded time-core v0.1.6
+14:10:45.621   Downloaded zerocopy v0.8.27
+14:10:45.640   Downloaded serde_derive v1.0.228
+14:10:45.642   Downloaded version_check v0.9.5
+14:10:45.643   Downloaded simd-adler32 v0.3.7
+14:10:45.645   Downloaded unicode-ident v1.0.20
+14:10:45.647   Downloaded utf8_iter v1.0.4
+14:10:45.648   Downloaded zeroize v1.8.2
+14:10:45.649   Downloaded crc32fast v1.5.0
+14:10:45.650   Downloaded crossbeam-epoch v0.9.18
+14:10:45.652   Downloaded httpdate v1.0.3
+14:10:45.653   Downloaded zerofrom-derive v0.1.6
+14:10:45.654   Downloaded strsim v0.11.1
+14:10:45.655   Downloaded getrandom v0.2.16
+14:10:45.657   Downloaded walrus-macro v0.24.0
+14:10:45.659   Downloaded wasm-bindgen-shared v0.2.105
+14:10:45.660   Downloaded subtle v2.6.1
+14:10:45.660   Downloaded brotli-decompressor v4.0.3
+14:10:45.666   Downloaded crossbeam-deque v0.8.6
+14:10:45.666   Downloaded heck v0.5.0
+14:10:45.668   Downloaded powerfmt v0.2.0
+14:10:45.669   Downloaded untrusted v0.9.0
+14:10:45.670   Downloaded yoke v0.8.0
+14:10:45.671   Downloaded zerofrom v0.1.6
+14:10:45.672   Downloaded leb128fmt v0.1.0
+14:10:45.673   Downloaded rustc-demangle v0.1.26
+14:10:45.675   Downloaded stable_deref_trait v1.2.1
+14:10:45.676   Downloaded synstructure v0.13.2
+14:10:45.677   Downloaded tinystr v0.8.1
+14:10:45.679   Downloaded twoway v0.1.8
+14:10:45.680   Downloaded unicase v2.8.1
+14:10:45.685   Downloaded zerovec-derive v0.11.1
+14:10:45.686   Downloaded tempfile v3.23.0
+14:10:45.688   Downloaded tiny_http v0.12.0
+14:10:45.688   Downloaded buf_redux v0.8.4
+14:10:45.689   Downloaded chunked_transfer v1.5.0
+14:10:45.690   Downloaded deranged v0.5.5
+14:10:45.691   Downloaded env_logger v0.11.8
+14:10:45.693   Downloaded errno v0.3.14
+14:10:45.694   Downloaded fastrand v2.3.0
+14:10:45.695   Downloaded foldhash v0.1.5
+14:10:45.696   Downloaded icu_collections v2.0.0
+14:10:45.701   Downloaded colorchoice v1.0.4
+14:10:45.703   Downloaded url v2.5.7
+14:10:45.704   Downloaded wasm-encoder v0.240.0
+14:10:45.707   Downloaded num_cpus v1.17.0
+14:10:45.709   Downloaded ureq v2.12.1
+14:10:45.713   Downloaded zerovec v0.11.4
+14:10:45.718   Downloaded serde v1.0.228
+14:10:45.720   Downloaded wasm-bindgen-cli-support v0.2.105
+14:10:45.724   Downloaded time v0.3.44
+14:10:45.730   Downloaded displaydoc v0.2.5
+14:10:45.732   Downloaded either v1.15.0
+14:10:45.733   Downloaded serde_json v1.0.145
+14:10:45.741   Downloaded id-arena v2.2.1
+14:10:45.741   Downloaded bitflags v2.10.0
+14:10:45.744   Downloaded crossbeam-utils v0.8.21
+14:10:45.746   Downloaded potential_utf v0.1.3
+14:10:45.747   Downloaded walrus v0.24.2
+14:10:45.754   Downloaded wasmparser v0.214.0
+14:10:45.761   Downloaded wasmparser v0.240.0
+14:10:45.769   Downloaded webpki-roots v1.0.3
+14:10:45.771   Downloaded cfg-if v1.0.4
+14:10:45.772   Downloaded clap_derive v4.5.49
+14:10:45.777   Downloaded equivalent v1.0.2
+14:10:45.777   Downloaded rustls v0.23.34
+14:10:45.789   Downloaded httparse v1.10.1
+14:10:45.789   Downloaded syn v2.0.108
+14:10:45.797   Downloaded env_filter v0.1.4
+14:10:45.801   Downloaded icu_properties v2.0.1
+14:10:45.802   Downloaded mime v0.3.17
+14:10:45.802   Downloaded num_threads v0.1.7
+14:10:45.803   Downloaded autocfg v1.5.0
+14:10:45.804   Downloaded iana-time-zone v0.1.64
+14:10:45.807   Downloaded mime_guess v2.0.5
+14:10:45.809   Downloaded num-conv v0.1.0
+14:10:45.809   Downloaded base64 v0.22.1
+14:10:45.811   Downloaded is_terminal_polyfill v1.70.2
+14:10:45.813   Downloaded percent-encoding v2.3.2
+14:10:45.813   Downloaded quick-error v1.2.3
+14:10:45.817   Downloaded itoa v1.0.15
+14:10:45.817   Downloaded rand_chacha v0.3.1
+14:10:45.817   Downloaded getrandom v0.3.4
+14:10:45.819   Downloaded icu_normalizer_data v2.0.0
+14:10:45.821   Downloaded fallible-iterator v0.2.0
+14:10:45.825   Downloaded rand_core v0.6.4
+14:10:45.825   Downloaded form_urlencoded v1.2.2
+14:10:45.825   Downloaded icu_locale_core v2.0.0
+14:10:45.833   Downloaded base64 v0.13.1
+14:10:45.833   Downloaded flate2 v1.1.5
+14:10:45.837   Downloaded hashbrown v0.12.3
+14:10:45.841   Downloaded clap v4.5.50
+14:10:45.846   Downloaded clap_lex v0.7.6
+14:10:45.848   Downloaded filetime v0.2.26
+14:10:45.853   Downloaded ppv-lite86 v0.2.21
+14:10:45.853   Downloaded quote v1.0.41
+14:10:45.853   Downloaded rayon-core v1.13.0
+14:10:45.857   Downloaded litemap v0.8.0
+14:10:45.857   Downloaded icu_normalizer v2.0.0
+14:10:45.861   Downloaded log v0.4.28
+14:10:45.865   Downloaded memchr v2.7.6
+14:10:45.870   Downloaded miniz_oxide v0.8.9
+14:10:45.873   Downloaded multipart v0.18.0
+14:10:45.877   Downloaded hashbrown v0.15.5
+14:10:45.885   Downloaded indexmap v1.9.3
+14:10:45.889   Downloaded num-traits v0.2.19
+14:10:45.889   Downloaded cc v1.2.43
+14:10:45.893   Downloaded hashbrown v0.14.5
+14:10:45.901   Downloaded once_cell v1.21.3
+14:10:45.901   Downloaded rouille v3.6.2
+14:10:45.909   Downloaded leb128 v0.2.5
+14:10:45.909   Downloaded clap_builder v4.5.50
+14:10:45.916   Downloaded indexmap v2.12.0
+14:10:45.916   Downloaded hashbrown v0.16.0
+14:10:45.921   Downloaded icu_provider v2.0.0
+14:10:45.925   Downloaded rayon v1.11.0
+14:10:45.933   Downloaded chrono v0.4.42
+14:10:45.936   Downloaded icu_properties_data v2.0.1
+14:10:45.943   Downloaded regex v1.12.2
+14:10:45.949   Downloaded idna v1.1.0
+14:10:45.953   Downloaded idna_adapter v1.2.1
+14:10:45.953   Downloaded rand v0.8.5
+14:10:45.955   Downloaded regex-automata v0.4.13
+14:10:45.969   Downloaded gimli v0.26.2
+14:10:45.981   Downloaded jiff v0.2.15
+14:10:45.993   Downloaded libc v0.2.177
+14:10:46.017   Downloaded ring v0.17.14
+14:10:46.049   Downloaded linux-raw-sys v0.11.0
+14:10:46.168    Compiling proc-macro2 v1.0.103
+14:10:46.168    Compiling unicode-ident v1.0.20
+14:10:46.221    Compiling quote v1.0.41
+14:10:46.340    Compiling cfg-if v1.0.4
+14:10:46.366    Compiling stable_deref_trait v1.2.1
+14:10:46.398    Compiling libc v0.2.177
+14:10:47.142    Compiling syn v2.0.108
+14:10:47.425    Compiling serde_core v1.0.228
+14:10:49.724    Compiling memchr v2.7.6
+14:10:50.746    Compiling synstructure v0.13.2
+14:10:51.101    Compiling autocfg v1.5.0
+14:10:51.337    Compiling zerocopy v0.8.27
+14:10:51.482    Compiling serde v1.0.228
+14:10:51.515    Compiling zerofrom-derive v0.1.6
+14:10:51.589    Compiling yoke-derive v0.8.0
+14:10:52.205    Compiling zerovec-derive v0.11.1
+14:10:52.333    Compiling zerofrom v0.1.6
+14:10:52.387    Compiling yoke v0.8.0
+14:10:52.501    Compiling displaydoc v0.2.5
+14:10:52.865    Compiling serde_derive v1.0.228
+14:10:52.889    Compiling zerovec v0.11.4
+14:10:55.320    Compiling tinystr v0.8.1
+14:10:55.430    Compiling getrandom v0.2.16
+14:10:55.555    Compiling crossbeam-utils v0.8.21
+14:10:55.648    Compiling litemap v0.8.0
+14:10:55.670    Compiling once_cell v1.21.3
+14:10:55.807    Compiling writeable v0.6.1
+14:10:55.811    Compiling log v0.4.28
+14:10:55.986    Compiling icu_locale_core v2.0.0
+14:10:56.105    Compiling potential_utf v0.1.3
+14:10:56.180    Compiling zerotrie v0.2.2
+14:10:56.511    Compiling bitflags v2.10.0
+14:10:56.870    Compiling icu_normalizer_data v2.0.0
+14:10:56.943    Compiling find-msvc-tools v0.1.4
+14:10:57.098    Compiling shlex v1.3.0
+14:10:57.187    Compiling icu_properties_data v2.0.1
+14:10:57.259    Compiling cc v1.2.43
+14:10:58.493    Compiling icu_provider v2.0.0
+14:10:58.622    Compiling icu_collections v2.0.0
+14:10:59.191    Compiling crossbeam-epoch v0.9.18
+14:10:59.285    Compiling ring v0.17.14
+14:10:59.596    Compiling smallvec v1.15.1
+14:10:59.610    Compiling version_check v0.9.5
+14:10:59.755    Compiling zeroize v1.8.2
+14:10:59.795    Compiling rayon-core v1.13.0
+14:10:59.857    Compiling rustls-pki-types v1.13.0
+14:10:59.881    Compiling ahash v0.8.12
+14:10:59.949    Compiling icu_normalizer v2.0.0
+14:11:01.066    Compiling icu_properties v2.0.1
+14:11:02.430    Compiling crossbeam-deque v0.8.6
+14:11:02.591    Compiling indexmap v1.9.3
+14:11:02.647    Compiling utf8parse v0.2.2
+14:11:02.683    Compiling equivalent v1.0.2
+14:11:02.709    Compiling rustix v1.1.2
+14:11:02.839    Compiling getrandom v0.3.4
+14:11:02.945    Compiling hashbrown v0.16.0
+14:11:03.473    Compiling unicase v2.8.1
+14:11:03.601    Compiling heck v0.5.0
+14:11:03.743    Compiling mime_guess v2.0.5
+14:11:04.086    Compiling indexmap v2.12.0
+14:11:04.862    Compiling anstyle-parse v0.2.7
+14:11:06.517    Compiling idna_adapter v1.2.1
+14:11:06.608    Compiling rand_core v0.6.4
+14:11:06.784    Compiling ppv-lite86 v0.2.21
+14:11:07.079    Compiling num-traits v0.2.19
+14:11:07.127    Compiling aho-corasick v1.1.3
+14:11:07.142    Compiling linux-raw-sys v0.11.0
+14:11:07.480    Compiling regex-syntax v0.8.8
+14:11:13.014    Compiling utf8_iter v1.0.4
+14:11:13.083    Compiling percent-encoding v2.3.2
+14:11:13.233    Compiling anstyle-query v1.1.4
+14:11:13.236    Compiling anyhow v1.0.100
+14:11:13.265    Compiling httparse v1.10.1
+14:11:13.345    Compiling crc32fast v1.5.0
+14:11:13.381    Compiling wasmparser v0.240.0
+14:11:13.428    Compiling is_terminal_polyfill v1.70.2
+14:11:13.453    Compiling hashbrown v0.12.3
+14:11:13.475    Compiling semver v1.0.27
+14:11:13.920    Compiling anstyle v1.0.13
+14:11:13.937    Compiling colorchoice v1.0.4
+14:11:13.973    Compiling untrusted v0.9.0
+14:11:14.016    Compiling foldhash v0.1.5
+14:11:14.066    Compiling either v1.15.0
+14:11:14.125    Compiling serde_json v1.0.145
+14:11:14.177    Compiling wasm-encoder v0.240.0
+14:11:14.184    Compiling rayon v1.11.0
+14:11:14.264    Compiling hashbrown v0.15.5
+14:11:14.787    Compiling anstream v0.6.21
+14:11:16.421    Compiling form_urlencoded v1.2.2
+14:11:16.551    Compiling idna v1.1.0
+14:11:18.253    Compiling regex-automata v0.4.13
+14:11:21.062    Compiling rand_chacha v0.3.1
+14:11:21.776    Compiling powerfmt v0.2.0
+14:11:21.913    Compiling simd-adler32 v0.3.7
+14:11:22.505    Compiling ryu v1.0.20
+14:11:22.689    Compiling alloc-no-stdlib v2.0.4
+14:11:22.736    Compiling fallible-iterator v0.2.0
+14:11:22.974    Compiling itoa v1.0.15
+14:11:23.035    Compiling safemem v0.3.3
+14:11:23.069    Compiling fastrand v2.3.0
+14:11:23.253    Compiling mime v0.3.17
+14:11:23.654    Compiling rustls v0.23.34
+14:11:23.717    Compiling wasm-bindgen-shared v0.2.105
+14:11:23.809    Compiling adler2 v2.0.1
+14:11:24.076    Compiling leb128fmt v0.1.0
+14:11:27.312    Compiling miniz_oxide v0.8.9
+14:11:28.528    Compiling tempfile v3.23.0
+14:11:28.905    Compiling buf_redux v0.8.4
+14:11:29.178    Compiling gimli v0.26.2
+14:11:31.320    Compiling alloc-stdlib v0.2.2
+14:11:31.368    Compiling deranged v0.5.5
+14:11:32.628    Compiling hashbrown v0.14.5
+14:11:33.316    Compiling rand v0.8.5
+14:11:33.892    Compiling regex v1.12.2
+14:11:34.062    Compiling url v2.5.7
+14:11:36.108    Compiling rustls-webpki v0.103.7
+14:11:38.137    Compiling id-arena v2.2.1
+14:11:38.243    Compiling walrus-macro v0.24.0
+14:11:38.734    Compiling webpki-roots v1.0.3
+14:11:38.800    Compiling twoway v0.1.8
+14:11:38.996    Compiling num_cpus v1.17.0
+14:11:40.024    Compiling httpdate v1.0.3
+14:11:40.332    Compiling time-core v0.1.6
+14:11:40.438    Compiling iana-time-zone v0.1.64
+14:11:40.857    Compiling num-conv v0.1.0
+14:11:40.928    Compiling num_threads v0.1.7
+14:11:41.049    Compiling quick-error v1.2.3
+14:11:41.091    Compiling clap_lex v0.7.6
+14:11:41.369    Compiling ascii v1.1.0
+14:11:41.771    Compiling strsim v0.11.1
+14:11:42.607    Compiling chunked_transfer v1.5.0
+14:11:42.672    Compiling leb128 v0.2.5
+14:11:42.723    Compiling base64 v0.22.1
+14:11:43.151    Compiling subtle v2.6.1
+14:12:01.411    Compiling walrus v0.24.2
+14:12:02.100    Compiling tiny_http v0.12.0
+14:12:06.457    Compiling clap_builder v4.5.50
+14:12:15.592    Compiling multipart v0.18.0
+14:12:16.441    Compiling time v0.3.44
+14:12:16.907    Compiling chrono v0.4.42
+14:12:20.089    Compiling threadpool v1.8.1
+14:12:20.707    Compiling webpki-roots v0.26.11
+14:12:20.728    Compiling flate2 v1.1.5
+14:12:20.774    Compiling env_filter v0.1.4
+14:12:21.128    Compiling wasmparser v0.214.0
+14:12:21.546    Compiling brotli-decompressor v4.0.3
+14:12:24.923    Compiling clap_derive v4.5.49
+14:12:26.036    Compiling filetime v0.2.26
+14:12:26.151    Compiling jiff v0.2.15
+14:12:35.769    Compiling base64 v0.13.1
+14:12:35.985    Compiling sha1_smol v1.0.1
+14:12:36.169    Compiling rustc-demangle v0.1.26
+14:12:37.005    Compiling wasm-bindgen-cli-support v0.2.105
+14:12:40.880    Compiling rouille v3.6.2
+14:12:43.885    Compiling env_logger v0.11.8
+14:12:44.757    Compiling clap v4.5.50
+14:12:44.782    Compiling ureq v2.12.1
+14:12:51.269    Compiling wasm-bindgen-cli v0.2.105
+14:12:58.437     Finished `release` profile [optimized] target(s) in 2m 13s
+14:12:58.441 warning: the following packages contain code that will be rejected by a future version of Rust: buf_redux v0.8.4, multipart v0.18.0
+14:12:58.441 note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+14:12:58.461   Installing /rust/bin/wasm-bindgen
+14:12:58.462   Installing /rust/bin/wasm-bindgen-test-runner
+14:12:58.462   Installing /rust/bin/wasm2es6js
+14:12:58.462    Installed package `wasm-bindgen-cli v0.2.105` (executables `wasm-bindgen`, `wasm-bindgen-test-runner`, `wasm2es6js`)
+14:12:58.558     Updating crates.io index
+14:12:58.855  Downloading crates ...
+14:12:58.887   Downloaded wasm-snip v0.4.0
+14:12:58.921   Installing wasm-snip v0.4.0
+14:12:58.924     Updating crates.io index
+14:12:58.981 warning: package `crossbeam-deque v0.7.1` in Cargo.lock is yanked in registry `crates-io`
+14:12:59.001     Updating crates.io index
+14:12:59.032  Downloading crates ...
+14:12:59.047   Downloaded num_cpus v1.10.1
+14:12:59.048   Downloaded clap v2.33.0
+14:12:59.056   Downloaded syn v1.0.5
+14:12:59.062   Downloaded libc v0.2.62
+14:12:59.071   Downloaded thread_local v0.3.6
+14:12:59.072   Downloaded crossbeam-utils v0.6.6
+14:12:59.073   Downloaded aho-corasick v0.7.6
+14:12:59.076   Downloaded crossbeam-queue v0.1.2
+14:12:59.079   Downloaded nodrop v0.1.13
+14:12:59.080   Downloaded strsim v0.8.0
+14:12:59.081   Downloaded unicode-xid v0.2.0
+14:12:59.081   Downloaded lazy_static v1.4.0
+14:12:59.082   Downloaded ansi_term v0.11.0
+14:12:59.089   Downloaded failure_derive v0.1.5
+14:12:59.090   Downloaded synstructure v0.10.2
+14:12:59.090   Downloaded backtrace v0.3.37
+14:12:59.095   Downloaded rustc_version v0.2.3
+14:12:59.096   Downloaded arrayvec v0.4.11
+14:12:59.099   Downloaded cfg-if v0.1.9
+14:12:59.099   Downloaded crossbeam-epoch v0.7.2
+14:12:59.101   Downloaded either v1.5.2
+14:12:59.101   Downloaded memoffset v0.5.1
+14:12:59.103   Downloaded semver-parser v0.7.0
+14:12:59.103   Downloaded atty v0.2.13
+14:12:59.104   Downloaded unicode-width v0.1.6
+14:12:59.105   Downloaded unicode-xid v0.1.0
+14:12:59.106   Downloaded scopeguard v1.0.0
+14:12:59.107   Downloaded bitflags v1.1.0
+14:12:59.108   Downloaded quote v1.0.2
+14:12:59.110   Downloaded vec_map v0.8.1
+14:12:59.111   Downloaded semver v0.9.0
+14:12:59.112   Downloaded walrus-macro v0.12.0
+14:12:59.112   Downloaded crossbeam-deque v0.7.1
+14:12:59.113   Downloaded heck v0.3.1
+14:12:59.114   Downloaded leb128 v0.2.4
+14:12:59.115   Downloaded proc-macro2 v0.4.30
+14:12:59.116   Downloaded failure v0.1.5
+14:12:59.118   Downloaded quote v0.6.13
+14:12:59.119   Downloaded rayon-core v1.6.0
+14:12:59.122   Downloaded log v0.4.8
+14:12:59.123   Downloaded cc v1.0.45
+14:12:59.127   Downloaded textwrap v0.11.0
+14:12:59.127   Downloaded rustc-demangle v0.1.16
+14:12:59.128   Downloaded wasmparser v0.37.2
+14:12:59.130   Downloaded memchr v2.2.1
+14:12:59.131   Downloaded proc-macro2 v1.0.3
+14:12:59.133   Downloaded unicode-segmentation v1.3.0
+14:12:59.134   Downloaded rayon v1.2.0
+14:12:59.139   Downloaded walrus v0.12.0
+14:12:59.142   Downloaded syn v0.15.44
+14:12:59.149   Downloaded regex v1.3.1
+14:12:59.155   Downloaded regex-syntax v0.6.12
+14:12:59.160   Downloaded backtrace-sys v0.1.31
+14:12:59.196    Compiling libc v0.2.62
+14:12:59.196    Compiling cfg-if v0.1.9
+14:12:59.218    Compiling semver-parser v0.7.0
+14:12:59.387    Compiling semver v0.9.0
+14:12:59.535    Compiling lazy_static v1.4.0
+14:12:59.563    Compiling rustc_version v0.2.3
+14:12:59.570    Compiling arrayvec v0.4.11
+14:12:59.660    Compiling memoffset v0.5.1
+14:12:59.685    Compiling proc-macro2 v0.4.30
+14:12:59.760    Compiling crossbeam-utils v0.6.6
+14:12:59.837    Compiling nodrop v0.1.13
+14:12:59.869    Compiling unicode-xid v0.1.0
+14:13:00.322    Compiling proc-macro2 v1.0.3
+14:13:00.410    Compiling syn v0.15.44
+14:13:00.449    Compiling scopeguard v1.0.0
+14:13:00.489    Compiling cc v1.0.45
+14:13:00.534    Compiling crossbeam-epoch v0.7.2
+14:13:00.949    Compiling quote v0.6.13
+14:13:01.067    Compiling rayon-core v1.6.0
+14:13:01.131    Compiling unicode-xid v0.2.0
+14:13:01.165    Compiling backtrace-sys v0.1.31
+14:13:02.441    Compiling crossbeam-deque v0.7.1
+14:13:02.544    Compiling crossbeam-queue v0.1.2
+14:13:02.614    Compiling num_cpus v1.10.1
+14:13:02.950    Compiling memchr v2.2.1
+14:13:03.056    Compiling syn v1.0.5
+14:13:03.144    Compiling failure_derive v0.1.5
+14:13:03.238    Compiling synstructure v0.10.2
+14:13:03.589    Compiling quote v1.0.2
+14:13:03.719    Compiling bitflags v1.1.0
+14:13:03.793    Compiling log v0.4.8
+14:13:03.845    Compiling rustc-demangle v0.1.16
+14:13:04.214    Compiling unicode-segmentation v1.3.0
+14:13:04.397    Compiling either v1.5.2
+14:13:04.449    Compiling rayon v1.2.0
+14:13:04.464    Compiling heck v0.3.1
+14:13:04.526    Compiling backtrace v0.3.37
+14:13:06.169    Compiling unicode-width v0.1.6
+14:13:06.203    Compiling textwrap v0.11.0
+14:13:06.519    Compiling aho-corasick v0.7.6
+14:13:06.699    Compiling walrus-macro v0.12.0
+14:13:07.255    Compiling failure v0.1.5
+14:13:07.417    Compiling id-arena v2.2.1
+14:13:07.654    Compiling thread_local v0.3.6
+14:13:07.826    Compiling atty v0.2.13
+14:13:07.854    Compiling regex-syntax v0.6.12
+14:13:08.610    Compiling vec_map v0.8.1
+14:13:08.693    Compiling strsim v0.8.0
+14:13:09.139    Compiling leb128 v0.2.4
+14:13:09.192    Compiling wasmparser v0.37.2
+14:13:11.868    Compiling ansi_term v0.11.0
+14:13:12.037    Compiling clap v2.33.0
+14:13:13.306    Compiling walrus v0.12.0
+14:13:23.105    Compiling regex v1.3.1
+14:13:24.580    Compiling wasm-snip v0.4.0
+14:13:29.537     Finished `release` profile [optimized] target(s) in 30.99s
+14:13:29.541   Installing /rust/bin/wasm-snip
+14:13:29.541    Installed package `wasm-snip v0.4.0` (executable `wasm-snip`)
+14:13:29.567 wasm-bindgen 0.2.105
+14:13:29.571 wasm-opt version 133 (version_133)
+14:13:29.572 wasm-snip 0.4.0
+14:13:29.573 ==> Preparing build utilities
+14:13:29.578 ==> Checking toolchain
+14:13:29.705 openjdk version "11.0.33.1" 2026-11-17 LTS
+14:13:29.705 OpenJDK Runtime Environment Corretto-11.0.33.1.1 (build 11.0.33.1+1-LTS)
+14:13:29.705 OpenJDK 64-Bit Server VM Corretto-11.0.33.1.1 (build 11.0.33.1+1-LTS, mixed mode)
+14:13:29.734 clang version 15.0.7 (AWS 15.0.7-3.amzn2023.0.4)
+14:13:29.734 Target: x86_64-amazon-linux-gnu
+14:13:29.734 Thread model: posix
+14:13:29.735 InstalledDir: /usr/bin
+14:13:29.752 LLD 15.0.7
+14:13:29.796 rustc 1.102.0-nightly (75a3786af 2026-11-30)
+14:13:29.837 cargo 1.102.0-nightly (39eba940b 2026-11-27)
+14:13:29.839 jq-1.8.1
+14:13:29.839 ==> Installing the pnpm version required by Anura BrowserJS
+14:13:30.105 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:30.973 
+14:13:30.973 added 1 package in 1s
+14:13:30.974 
+14:13:30.974 1 package is looking for funding
+14:13:30.974   run `npm fund` for details
+14:13:31.557 10.12.1
+14:13:31.571 ==> Updating submodules
+14:13:31.624 ==> Building original Anura static distribution
+14:13:31.635 git submodule update --recursive
+14:13:31.693 mkdir -p build/lib
+14:13:31.697 npm i
+14:13:31.955 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:35.788 
+14:13:35.789 up to date, audited 686 packages in 4s
+14:13:35.789 
+14:13:35.789 208 packages are looking for funding
+14:13:35.789   run `npm fund` for details
+14:13:36.033 
+14:13:36.034 38 vulnerabilities (4 low, 17 moderate, 16 high, 1 critical)
+14:13:36.034 
+14:13:36.034 To address issues that do not require attention, run:
+14:13:36.034   npm audit fix
+14:13:36.034 
+14:13:36.034 To address all issues (including breaking changes), run:
+14:13:36.034   npm audit fix --force
+14:13:36.034 
+14:13:36.034 Run `npm audit` for details.
+14:13:36.059 cd server; npm i
+14:13:36.341 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:37.351 
+14:13:37.352 added 79 packages, and audited 80 packages in 1s
+14:13:37.352 
+14:13:37.352 15 packages are looking for funding
+14:13:37.352   run `npm fund` for details
+14:13:37.358 
+14:13:37.358 5 vulnerabilities (1 moderate, 3 high, 1 critical)
+14:13:37.358 
+14:13:37.358 To address all issues, run:
+14:13:37.358   npm audit fix
+14:13:37.358 
+14:13:37.358 Run `npm audit` for details.
+14:13:37.359 npm warn install-scripts 1 package has install scripts not yet covered by allowScripts:
+14:13:37.360 npm warn install-scripts   bufferutil@4.0.9 (install: node-gyp-build)
+14:13:37.360 npm warn install-scripts
+14:13:37.360 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+14:13:37.377 make hooks
+14:13:37.381 make[1]: Entering directory '/vercel/path0'
+14:13:37.385 mkdir -p .git/hooks
+14:13:37.389 echo -e "#!/bin/sh\nmake lint\ngit update-index --again" > .git/hooks/pre-commit
+14:13:37.391 chmod +x .git/hooks/pre-commit
+14:13:37.394 make[1]: Leaving directory '/vercel/path0'
+14:13:37.395 >build/bootstrap
+14:13:37.397 mkdir -p build/libs/webdav
+14:13:37.400 cp node_modules/webdav/dist/web/index.js build/libs/webdav
+14:13:37.403 jq '.version' node_modules/webdav/package.json > build/libs/webdav/version
+14:13:37.408 mkdir -p build/libs/workbox
+14:13:37.412 npx workbox-cli copyLibraries build/libs/workbox/
+14:13:37.738 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:38.959 The Workbox libraries were copied to /vercel/path0/build/libs/workbox/workbox-v7.4.0
+14:13:38.960 Add a call to workbox.setConfig({modulePathPrefix: '...'}) to your service worker to use these local libraries.
+14:13:38.960 See https://goo.gl/Fo9gPX for further documentation.
+14:13:38.985 jq '.version' node_modules/workbox-build/package.json > build/libs/workbox/version
+14:13:38.991 mkdir -p build/libs/mime
+14:13:38.994 cp -r node_modules/mime/dist/* build/libs/mime 
+14:13:38.997 npx rollup -f iife build/libs/mime/src/index.js -o build/libs/mime/mime.iife.js -n mime --exports named
+14:13:39.253 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:39.379 
+14:13:39.379 build/libs/mime/src/index.js → build/libs/mime/mime.iife.js...
+14:13:39.478 (!) "this" has been rewritten to "undefined"
+14:13:39.478 https://rollupjs.org/troubleshooting/#error-this-is-undefined
+14:13:39.478 build/libs/mime/src/Mime.js
+14:13:39.478 1: var __classPrivateFieldGet = (this && this.__classPrivateFieldGet) || function (receiver, state, kind, f) {
+14:13:39.478                                  ^
+14:13:39.478 2:     if (kind === "a" && !f) throw new TypeError("Private accessor was defined without a getter");
+14:13:39.478 3:     if (typeof state === "function" ? receiver !== state || !f : !state.has(receiver)) throw new TypeError("Cannot re...
+14:13:39.478 ...and 1 other occurrence
+14:13:39.479 created build/libs/mime/mime.iife.js in 100ms
+14:13:39.496 jq '.version' node_modules/mime/package.json > build/libs/mime/version
+14:13:39.501 mkdir -p build/libs/idb-keyval
+14:13:39.504 cp node_modules/idb-keyval/dist/umd.js build/libs/idb-keyval/idb-keyval.js
+14:13:39.507 jq '.version' node_modules/idb-keyval/package.json > build/libs/idb-keyval/version
+14:13:39.512 mkdir -p build/libs/comlink
+14:13:39.515 cp node_modules/comlink/dist/esm/comlink.min.mjs build/libs/comlink/comlink.min.mjs
+14:13:39.517 cp node_modules/comlink/dist/esm/comlink.min.mjs.map build/libs/comlink/comlink.min.mjs.map
+14:13:39.519 cp node_modules/comlink/dist/umd/comlink.min.js build/libs/comlink/comlink.min.umd.js
+14:13:39.521 cp node_modules/comlink/dist/umd/comlink.min.js.map build/libs/comlink/comlink.min.umd.js.map
+14:13:39.524 sed -i build/libs/comlink/comlink.min.umd.js -e 's|//# sourceMappingURL=comlink.min.js.map|//# sourceMappingURL=comlink.min.umd.js.map|'
+14:13:39.527 jq '.version' node_modules/comlink/package.json > build/libs/comlink/version
+14:13:39.531 mkdir -p build/assets
+14:13:39.535 curl https://github.com/finnhvman/matter/releases/latest/download/matter.css -L -o build/assets/matter.css
+14:13:39.551   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+14:13:39.551                                  Dload  Upload  Total   Spent   Left   Speed
+14:13:39.763 
+  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0
+14:13:39.855 
+  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0
+  0      0   0      0   0      0      0      0                              0
+14:13:39.867 
+  0      0   0      0   0      0      0      0                              0
+100  46678 100  46678   0      0 139.2k      0                              0
+100  46678 100  46678   0      0 139.2k      0                              0
+100  46678 100  46678   0      0 139.1k      0                              0
+14:13:39.870 mkdir -p build/libs/dreamland
+14:13:39.874 cp node_modules/dreamland/dist/all.js build/libs/dreamland/all.js
+14:13:39.877 cp node_modules/dreamland/dist/all.js.map build/libs/dreamland/all.js.map
+14:13:39.881 jq '.version' node_modules/dreamland/package.json > build/libs/dreamland/version
+14:13:39.886 mkdir -p build/libs/filer
+14:13:39.890 cp node_modules/filer/dist/filer.min.js build/libs/filer/filer.min.js
+14:13:39.893 cp node_modules/filer/dist/filer.min.js.map build/libs/filer/filer.min.js.map
+14:13:39.897 jq '.version' node_modules/filer/package.json > build/libs/filer/version
+14:13:39.903 cd external/native-file-system-adapter; npm i; npm run build
+14:13:40.213 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:43.872 
+14:13:43.872 added 295 packages, and audited 296 packages in 4s
+14:13:43.872 
+14:13:43.872 80 packages are looking for funding
+14:13:43.872   run `npm fund` for details
+14:13:43.894 
+14:13:43.895 16 vulnerabilities (4 moderate, 11 high, 1 critical)
+14:13:43.895 
+14:13:43.895 To address issues that do not require attention, run:
+14:13:43.895   npm audit fix
+14:13:43.895 
+14:13:43.895 To address all issues (including breaking changes), run:
+14:13:43.895   npm audit fix --force
+14:13:43.895 
+14:13:43.895 Run `npm audit` for details.
+14:13:43.896 npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+14:13:43.896 npm warn install-scripts   core-js@3.21.1 (postinstall: node -e "try{require('./postinstall')}catch(e){}")
+14:13:43.896 npm warn install-scripts   esbuild@0.23.0 (postinstall: node install.js)
+14:13:43.896 npm warn install-scripts
+14:13:43.896 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+14:13:44.042 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:44.063 
+14:13:44.064 > native-file-system-adapter@3.0.1 build
+14:13:44.064 > rm -rf dist && rollup -c rollup.config.js
+14:13:44.064 
+14:13:44.208 
+14:13:44.208 src/es6.js → dist/output.js...
+14:13:44.706 created dist/output.js in 498ms
+14:13:44.722 mkdir -p build/libs/nfsadapter
+14:13:44.724 mkdir -p build/libs/nfsadapter/adapters
+14:13:44.727 cp external/native-file-system-adapter/dist/output.js build/libs/nfsadapter/nfsadapter.js
+14:13:44.730 cp external/native-file-system-adapter/src/adapters/filer.js build/libs/nfsadapter/adapters/anuraadapter.js
+14:13:44.733 cp external/native-file-system-adapter/src/util.js build/libs/nfsadapter/
+14:13:44.737 cp external/native-file-system-adapter/src/config.js build/libs/nfsadapter/	
+14:13:44.739 mkdir -p build/libs/fflate
+14:13:44.743 cp node_modules/fflate/esm/browser.js build/libs/fflate/browser.js
+14:13:44.745 jq '.version' node_modules/fflate/package.json > build/libs/fflate/version
+14:13:44.751 mkdir -p build/libs/libcurl
+14:13:44.754 cp node_modules/libcurl.js/libcurl.mjs build/libs/libcurl/libcurl.mjs
+14:13:44.758 cp node_modules/libcurl.js/libcurl.wasm build/libs/libcurl/libcurl.wasm
+14:13:44.761 jq '.version' node_modules/libcurl.js/package.json > build/libs/libcurl/version
+14:13:44.769 mkdir -p build/bin
+14:13:44.772 cd external/chimerix; npm i
+14:13:44.997 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:45.960 npm warn deprecated glob@8.1.0: Glob versions prior to v9 are no longer supported
+14:13:50.928 
+14:13:50.928 added 161 packages, and audited 167 packages in 6s
+14:13:50.929 
+14:13:50.929 29 packages are looking for funding
+14:13:50.929   run `npm fund` for details
+14:13:50.943 
+14:13:50.944 11 vulnerabilities (1 low, 2 moderate, 8 high)
+14:13:50.944 
+14:13:50.944 To address issues that do not require attention, run:
+14:13:50.944   npm audit fix
+14:13:50.944 
+14:13:50.944 To address all issues (including breaking changes), run:
+14:13:50.944   npm audit fix --force
+14:13:50.944 
+14:13:50.944 Run `npm audit` for details.
+14:13:50.971 cd external/chimerix; npx rollup -c rollup.config.js
+14:13:51.189 npm warn Unknown env config "cache-dir". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+14:13:51.317 
+14:13:51.317 src/main_anura.js → dist/chimerix.ajs...
+14:13:52.385 created dist/chimerix.ajs in 1s
+14:13:52.434 cp external/chimerix/dist/chimerix.ajs bin/chimerix.ajs
+14:13:52.437 mkdir -p build/libs/
+14:13:52.447 cd external/v86; make build/libv86.js
+14:13:52.451 make[1]: Entering directory '/vercel/path0/external/v86'
+14:13:52.459 mkdir -p closure-compiler
+14:13:52.460 # don't upgrade until https://github.com/google/closure-compiler/issues/3972 is fixed
+14:13:52.461 wget -nv -O closure-compiler/compiler.jar https://repo1.maven.org/maven2/com/google/javascript/closure-compiler/v20210601/closure-compiler-v20210601.jar
+14:13:52.719 2026-12-01 21:13:52 URL:https://repo1.maven.org/maven2/com/google/javascript/closure-compiler/v20210601/closure-compiler-v20210601.jar [12634009/12634009] -> "closure-compiler/compiler.jar" [1]
+14:13:52.730 mkdir -p build
+14:13:52.731 ls -lh build/libv86.js
+14:13:52.732 ls: cannot access 'build/libv86.js': No such file or directory
+14:13:52.732 make[1]: [Makefile:133: build/libv86.js] Error 2 (ignored)
+14:13:52.733 java -jar closure-compiler/compiler.jar \
+14:13:52.733 	--js_output_file build/libv86.js\
+14:13:52.733 	--define=DEBUG=false\
+14:13:52.733 	--generate_exports --externs src/externs.js --warning_level VERBOSE --jscomp_error accessControls --jscomp_error checkRegExp --jscomp_error checkTypes --jscomp_error checkVars --jscomp_error conformanceViolations --jscomp_error const --jscomp_error constantProperty --jscomp_error deprecated --jscomp_error deprecatedAnnotations --jscomp_error duplicateMessage --jscomp_error es5Strict --jscomp_error externsValidation --jscomp_error globalThis --jscomp_error invalidCasts --jscomp_error misplacedTypeAnnotation --jscomp_error missingProperties --jscomp_error missingReturn --jscomp_error msgDescriptions --jscomp_error nonStandardJsDocs --jscomp_error suspiciousCode --jscomp_error strictModuleDepCheck --jscomp_error typeInvalidation --jscomp_error undefinedVars --jscomp_error unknownDefines --jscomp_error visibility --use_types_for_optimization --assume_function_wrapper --summary_detail_level 3 --language_in ECMASCRIPT_2020 --language_out ECMASCRIPT_2020\
+14:13:52.733 	--compilation_level SIMPLE\
+14:13:52.733 	--jscomp_off=missingProperties\
+14:13:52.733 	--output_wrapper ';(function(){%output%}).call(this);'\
+14:13:52.733 	--js src/cjs.js src/const.js src/io.js src/main.js src/lib.js src/buffer.js src/ide.js src/pci.js src/floppy.js src/dma.js src/pit.js src/vga.js src/ps2.js src/rtc.js src/uart.js src/acpi.js src/iso9660.js src/state.js src/ne2k.js src/sb16.js src/virtio.js src/virtio_console.js src/virtio_net.js src/virtio_balloon.js src/bus.js src/log.js src/cpu.js src/elf.js src/kernel.js\
+14:13:52.733 	--js src/browser/screen.js src/browser/keyboard.js src/browser/mouse.js src/browser/speaker.js src/browser/serial.js src/browser/network.js src/browser/starter.js src/browser/worker_bus.js src/browser/dummy_screen.js src/browser/ansi_screen.js src/browser/inbrowser_network.js src/browser/fake_network.js src/browser/wisp_network.js src/browser/fetch_network.js src/browser/print_stats.js src/browser/filestorage.js src/browser/modem.js\
+14:13:52.733 	--js lib/9p.js lib/9p-filer.js lib/filesystem.js lib/marshall.js
+14:14:02.638 0 error(s), 0 warning(s), 79.1% typed
+14:14:02.761 ls -lh build/libv86.js
+14:14:02.763 -rw-r--r-- 1 root root 355K Dec  1 21:14 build/libv86.js
+14:14:02.763 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:02.763 cp external/v86/build/libv86.js build/lib/libv86.js
+14:14:02.774 cd external/v86; make src/rust/gen/interpreter.rs
+14:14:02.778 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:02.786 ./gen/generate_interpreter.js --output-dir build/ --table interpreter
+14:14:02.855 [+] Wrote table interpreter.rs.
+14:14:02.864 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:02.865 cd external/v86; make src/rust/gen/interpreter0f.rs
+14:14:02.869 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:02.878 ./gen/generate_interpreter.js --output-dir build/ --table interpreter0f
+14:14:02.940 [+] Wrote table interpreter0f.rs.
+14:14:02.945 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:02.945 cd external/v86; make src/rust/gen/jit.rs
+14:14:02.949 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:02.956 ./gen/generate_jit.js --output-dir build/ --table jit
+14:14:03.019 [+] Wrote table jit.rs.
+14:14:03.028 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:03.029 cd external/v86; make src/rust/gen/jit0f.rs
+14:14:03.033 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:03.042 ./gen/generate_jit.js --output-dir build/ --table jit0f
+14:14:03.118 [+] Wrote table jit0f.rs.
+14:14:03.122 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:03.123 cd external/v86; make src/rust/gen/analyzer.rs
+14:14:03.126 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:03.135 ./gen/generate_analyzer.js --output-dir build/ --table analyzer
+14:14:03.192 [+] Wrote table analyzer.rs.
+14:14:03.198 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:03.198 cd external/v86; make src/rust/gen/analyzer0f.rs
+14:14:03.202 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:03.208 ./gen/generate_analyzer.js --output-dir build/ --table analyzer0f
+14:14:03.260 [+] Wrote table analyzer0f.rs.
+14:14:03.263 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:03.264 cd external/v86; make build/softfloat.o
+14:14:03.268 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:03.275 mkdir -p build
+14:14:03.276 clang -c -Wall \
+14:14:03.276     --target=wasm32 -O3 -flto -nostdlib -fvisibility=hidden -ffunction-sections -fdata-sections \
+14:14:03.276     -DSOFTFLOAT_FAST_INT64 -DINLINE_LEVEL=5 -DSOFTFLOAT_FAST_DIV32TO16 -DSOFTFLOAT_FAST_DIV64TO32 \
+14:14:03.277     -o build/softfloat.o \
+14:14:03.277     lib/softfloat/softfloat.c
+14:14:03.312 lib/softfloat/softfloat.c:6241:2: warning: unused label 'packReturn' [-Wunused-label]
+14:14:03.313  packReturn:
+14:14:03.313  ^~~~~~~~~~~
+14:14:03.317 lib/softfloat/softfloat.c:7072:2: warning: unused label 'packReturn' [-Wunused-label]
+14:14:03.317  packReturn:
+14:14:03.317  ^~~~~~~~~~~
+14:14:03.320 lib/softfloat/softfloat.c:7804:2: warning: unused label 'packReturn' [-Wunused-label]
+14:14:03.321  packReturn:
+14:14:03.321  ^~~~~~~~~~~
+14:14:03.328 lib/softfloat/softfloat.c:9576:2: warning: unused label 'packReturn' [-Wunused-label]
+14:14:03.328  packReturn:
+14:14:03.328  ^~~~~~~~~~~
+14:14:04.115 4 warnings generated.
+14:14:04.119 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:04.119 cd external/v86; make build/zstddeclib.o
+14:14:04.123 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:04.130 mkdir -p build
+14:14:04.131 clang -c -Wall \
+14:14:04.131     --target=wasm32 -O3 -flto -nostdlib -fvisibility=hidden -ffunction-sections -fdata-sections \
+14:14:04.131     -DZSTDLIB_VISIBILITY="" \
+14:14:04.131     -o build/zstddeclib.o \
+14:14:04.132     lib/zstd/zstddeclib.c
+14:14:04.201 lib/zstd/zstddeclib.c:7663:25: warning: use of bitwise '&' with boolean operands [-Wbitwise-instead-of-logical]
+14:14:04.201                         (BIT_reloadDStreamFast(&bitD1) == BIT_DStream_unfinished)
+14:14:04.202                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+14:14:04.202 lib/zstd/zstddeclib.c:1327:38: note: expanded from macro 'LIKELY'
+14:14:04.202 #define LIKELY(x) (__builtin_expect((x), 1))
+14:14:04.202                                     ~^~
+14:14:04.202 lib/zstd/zstddeclib.c:7663:25: note: cast one or both operands to int to silence this warning
+14:14:04.202 lib/zstd/zstddeclib.c:7663:25: warning: use of bitwise '&' with boolean operands [-Wbitwise-instead-of-logical]
+14:14:04.202                         (BIT_reloadDStreamFast(&bitD1) == BIT_DStream_unfinished)
+14:14:04.202                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+14:14:04.202 lib/zstd/zstddeclib.c:1327:38: note: expanded from macro 'LIKELY'
+14:14:04.202 #define LIKELY(x) (__builtin_expect((x), 1))
+14:14:04.202                                      ^
+14:14:04.202 lib/zstd/zstddeclib.c:7663:25: note: cast one or both operands to int to silence this warning
+14:14:04.202 lib/zstd/zstddeclib.c:7663:25: warning: use of bitwise '&' with boolean operands [-Wbitwise-instead-of-logical]
+14:14:04.203                         (BIT_reloadDStreamFast(&bitD1) == BIT_DStream_unfinished)
+14:14:04.203                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+14:14:04.203 lib/zstd/zstddeclib.c:1327:38: note: expanded from macro 'LIKELY'
+14:14:04.203 #define LIKELY(x) (__builtin_expect((x), 1))
+14:14:04.203                                      ^
+14:14:04.203 lib/zstd/zstddeclib.c:7663:25: note: cast one or both operands to int to silence this warning
+14:14:04.259 lib/zstd/zstddeclib.c:6507:18: warning: unused variable 'LL_defaultNorm' [-Wunused-const-variable]
+14:14:04.259 static const S16 LL_defaultNorm[MaxLL+1] = { 4, 3, 2, 2, 2, 2, 2, 2,
+14:14:04.259                  ^
+14:14:04.259 lib/zstd/zstddeclib.c:6513:18: warning: unused variable 'LL_defaultNormLog' [-Wunused-const-variable]
+14:14:04.259 static const U32 LL_defaultNormLog = LL_DEFAULTNORMLOG;
+14:14:04.259                  ^
+14:14:04.259 lib/zstd/zstddeclib.c:6522:18: warning: unused variable 'ML_defaultNorm' [-Wunused-const-variable]
+14:14:04.259 static const S16 ML_defaultNorm[MaxML+1] = { 1, 4, 3, 2, 2, 2, 2, 2,
+14:14:04.260                  ^
+14:14:04.260 lib/zstd/zstddeclib.c:6530:18: warning: unused variable 'ML_defaultNormLog' [-Wunused-const-variable]
+14:14:04.260 static const U32 ML_defaultNormLog = ML_DEFAULTNORMLOG;
+14:14:04.260                  ^
+14:14:04.260 lib/zstd/zstddeclib.c:6532:18: warning: unused variable 'OF_defaultNorm' [-Wunused-const-variable]
+14:14:04.260 static const S16 OF_defaultNorm[DefaultMaxOff+1] = { 1, 1, 1, 1, 1, 1, 2, 2,
+14:14:04.260                  ^
+14:14:04.260 lib/zstd/zstddeclib.c:6537:18: warning: unused variable 'OF_defaultNormLog' [-Wunused-const-variable]
+14:14:04.260 static const U32 OF_defaultNormLog = OF_DEFAULTNORMLOG;
+14:14:04.260                  ^
+14:14:05.208 9 warnings generated.
+14:14:05.212 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:05.213 cd external/v86; make build/v86.wasm
+14:14:05.216 make[1]: Entering directory '/vercel/path0/external/v86'
+14:14:05.228 mkdir -p build/
+14:14:05.229 BLOCK_SIZE=K ls -l build/v86.wasm
+14:14:05.232 ls: cannot access 'build/v86.wasm': No such file or directory
+14:14:05.232 make[1]: [Makefile:212: build/v86.wasm] Error 2 (ignored)
+14:14:05.232 cargo rustc --release --target wasm32-unknown-unknown -- -C linker=tools/rust-lld-wrapper -C link-args="--import-table --global-base=4096 " -C link-args="build/softfloat.o" -C link-args="build/zstddeclib.o" --verbose -C target-feature=+bulk-memory -C target-feature=+multivalue -C target-feature=+simd128
+14:14:05.304    Compiling v86 v0.1.0 (/vercel/path0/external/v86)
+14:14:05.861 warning: use of deprecated constant `std::u8::MAX`: replaced by the `MAX` associated constant on this type
+14:14:05.861   --> src/rust/wasmgen/wasm_builder.rs:14:40
+14:14:05.861    |
+14:14:05.861 14 |         dbg_assert!(self <= ::std::u8::MAX as usize);
+14:14:05.861    |                                        ^^^
+14:14:05.861    |
+14:14:05.861    = note: `#[warn(deprecated)]` on by default
+14:14:05.861 
+14:14:05.864 warning: use of deprecated constant `std::u16::MAX`: replaced by the `MAX` associated constant on this type
+14:14:05.865   --> src/rust/wasmgen/wasm_builder.rs:24:41
+14:14:05.865    |
+14:14:05.865 24 |         dbg_assert!(self <= ::std::u16::MAX as usize);
+14:14:05.865    |                                         ^^^
+14:14:05.865 
+14:14:21.796 warning: linker stderr: b''
+14:14:21.796  |
+14:14:21.797  = note: `#[warn(linker_messages)]` on by default
+14:14:21.797 
+14:14:21.797 warning: linker stdout: b''
+14:14:21.797 
+14:14:21.825 warning: `v86` (lib) generated 4 warnings
+14:14:21.825     Finished `release` profile [optimized] target(s) in 16.56s
+14:14:21.827 cp build/wasm32-unknown-unknown/release/v86.wasm build/v86.wasm
+14:14:21.829 false && wasm-opt -O2 --strip-debug build/v86.wasm -o build/v86.wasm
+14:14:21.830 make[1]: [Makefile:215: build/v86.wasm] Error 1 (ignored)
+14:14:21.830 BLOCK_SIZE=K ls -l build/v86.wasm
+14:14:21.833 -rwxr-xr-x 1 root root 1931K Dec  1 21:14 build/v86.wasm
+14:14:21.833 make[1]: Leaving directory '/vercel/path0/external/v86'
+14:14:21.834 cp external/v86/build/v86.wasm build/lib/v86.wasm
+14:14:21.836 cp -r external/v86/bios public
+14:14:21.843 cd external/anura-browserjs; pnpm i
+14:14:22.249 Scope: all 14 workspace projects
+14:14:22.384 Lockfile is up to date, resolution step is skipped
+14:14:22.460 Progress: resolved 1, reused 0, downloaded 0, added 0
+14:14:22.549 Packages: +1175
+14:14:22.549 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+14:14:23.462 Progress: resolved 1175, reused 0, downloaded 91, added 26
+14:14:24.462 Progress: resolved 1175, reused 0, downloaded 120, added 35
+14:14:25.464 Progress: resolved 1175, reused 0, downloaded 126, added 35
+14:14:26.465 Progress: resolved 1175, reused 0, downloaded 215, added 67
+14:14:27.463 Progress: resolved 1175, reused 0, downloaded 390, added 125
+14:14:28.467 Progress: resolved 1175, reused 0, downloaded 430, added 134
+14:14:29.468 Progress: resolved 1175, reused 0, downloaded 499, added 155
+14:14:30.467 Progress: resolved 1175, reused 0, downloaded 560, added 172
+14:14:31.466 Progress: resolved 1175, reused 0, downloaded 622, added 191
+14:14:32.467 Progress: resolved 1175, reused 0, downloaded 759, added 242
+14:14:33.468 Progress: resolved 1175, reused 0, downloaded 829, added 266
+14:14:34.468 Progress: resolved 1175, reused 0, downloaded 899, added 293
+14:14:35.468 Progress: resolved 1175, reused 0, downloaded 914, added 297
+14:14:37.117 Progress: resolved 1175, reused 0, downloaded 915, added 297
+14:14:38.118 Progress: resolved 1175, reused 0, downloaded 1106, added 361
+14:14:39.119 Progress: resolved 1175, reused 0, downloaded 1163, added 424
+14:14:40.119 Progress: resolved 1175, reused 0, downloaded 1163, added 622
+14:14:41.121 Progress: resolved 1175, reused 0, downloaded 1163, added 771
+14:14:42.121 Progress: resolved 1175, reused 0, downloaded 1163, added 911
+14:14:43.121 Progress: resolved 1175, reused 0, downloaded 1163, added 926
+14:14:45.789 Progress: resolved 1175, reused 0, downloaded 1163, added 927
+14:14:46.370 Progress: resolved 1175, reused 0, downloaded 1163, added 1175, done
+14:14:47.000 
+14:14:47.000 dependencies:
+14:14:47.000 + eslint 10.1.0
+14:14:47.000 + prettier 3.6.2
+14:14:47.000 
+14:14:47.000 devDependencies:
+14:14:47.000 + @eslint/eslintrc 3.3.5
+14:14:47.000 + @eslint/js 10.0.1
+14:14:47.000 + @mercuryworkshop/wisp-js 0.4.1
+14:14:47.000 + @rsdoctor/rspack-plugin 1.4.0
+14:14:47.000 + @rspack/cli 1.5.8
+14:14:47.000 + @rspack/core 1.5.8
+14:14:47.000 + @typescript-eslint/eslint-plugin 8.57.3-alpha.3
+14:14:47.000 + @typescript-eslint/parser 8.57.3-alpha.3
+14:14:47.000 + bufferutil 4.0.9
+14:14:47.000 + chafa-wasm 0.3.1
+14:14:47.000 + chalk 5.6.2
+14:14:47.000 + ts-checker-rspack-plugin 1.1.6
+14:14:47.000 + vite 7.1.12
+14:14:47.000 
+14:14:47.000 ╭ Warning ─────────────────────────────────────────────────────────────────────╮
+14:14:47.000 │                                                                              │
+14:14:47.000 │   Ignored build scripts: core-js, esbuild.                                   │
+14:14:47.000 │   Run "pnpm approve-builds" to pick which dependencies should be allowed     │
+14:14:47.000 │   to run scripts.                                                            │
+14:14:47.000 │                                                                              │
+14:14:47.000 ╰──────────────────────────────────────────────────────────────────────────────╯
+14:14:47.000 
+14:14:47.049 Done in 25.1s using pnpm v10.12.1
+14:14:47.097 cd external/anura-browserjs/packages/scramjet/packages/core; pnpm rewriter:build
+14:14:47.479 
+14:14:47.479 > @mercuryworkshop/scramjet@2.0.67-alpha.2 rewriter:build /vercel/path0/external/anura-browserjs/packages/scramjet/packages/core
+14:14:47.479 > cd rewriter/wasm/ && bash build.sh && cd ../../
+14:14:47.479 
+14:14:47.519 warning: Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.519 warning: Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.519 warning: Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.519 warning: Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.519 warning: workspace (manifest) generated 4 warnings
+14:14:47.519 warning: js/Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.520 warning: js/Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.520 warning: js/Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.520 warning: js/Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.520 warning: `js` (manifest) generated 4 warnings
+14:14:47.520 warning: coverage-macro/Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.520 warning: coverage-macro/Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.520 warning: coverage-macro/Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.520 warning: coverage-macro/Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.520 warning: `coverage-macro` (manifest) generated 4 warnings
+14:14:47.520 warning: native/Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.520 warning: native/Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.520 warning: native/Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.520 warning: native/Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.520 warning: `native` (manifest) generated 4 warnings
+14:14:47.520 warning: wasm/Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.520 warning: wasm/Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.520 warning: wasm/Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.520 warning: wasm/Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.520 warning: `wasm` (manifest) generated 4 warnings
+14:14:47.520 warning: transform/Cargo.toml: `lints.clippy.cast-possible-truncation` is deprecated in favor of `lints.clippy.cast_possible_truncation` and will not work in a future edition
+14:14:47.520 warning: transform/Cargo.toml: `lints.clippy.missing-errors-doc` is deprecated in favor of `lints.clippy.missing_errors_doc` and will not work in a future edition
+14:14:47.520 warning: transform/Cargo.toml: `lints.clippy.must-use-candidate` is deprecated in favor of `lints.clippy.must_use_candidate` and will not work in a future edition
+14:14:47.520 warning: transform/Cargo.toml: `lints.clippy.struct-excessive-bools` is deprecated in favor of `lints.clippy.struct_excessive_bools` and will not work in a future edition
+14:14:47.520 warning: `transform` (manifest) generated 4 warnings
+14:14:47.570     Updating crates.io index
+14:14:47.857  Downloading crates ...
+14:14:47.881   Downloaded cfg-if v1.0.1
+14:14:47.883   Downloaded allocator-api2 v0.2.21
+14:14:47.885   Downloaded castaway v0.2.4
+14:14:47.886   Downloaded cow-utils v0.1.3
+14:14:47.887   Downloaded oxc-miette v2.5.1
+14:14:47.890   Downloaded compact_str v0.9.0
+14:14:47.893   Downloaded quote v1.0.40
+14:14:47.896   Downloaded bumpalo v3.19.0
+14:14:47.899   Downloaded oxc_ast v0.95.0
+14:14:47.906   Downloaded oxc_diagnostics v0.95.0
+14:14:47.907   Downloaded oxc_estree v0.95.0
+14:14:47.909   Downloaded siphasher v1.0.1
+14:14:47.910   Downloaded wasm-bindgen v0.2.105
+14:14:47.913   Downloaded thiserror-impl v2.0.17
+14:14:47.915   Downloaded oxc_data_structures v0.95.0
+14:14:47.916   Downloaded seq-macro v0.3.6
+14:14:47.918   Downloaded smawk v0.3.2
+14:14:47.920   Downloaded unicode-linebreak v0.1.5
+14:14:47.921   Downloaded nonmax v0.5.5
+14:14:47.923   Downloaded oxc_ast_macros v0.95.0
+14:14:47.924   Downloaded dragonbox_ecma v0.0.5
+14:14:47.926   Downloaded oxc v0.95.0
+14:14:47.928   Downloaded wasm-bindgen-macro v0.2.105
+14:14:47.929   Downloaded phf_shared v0.13.1
+14:14:47.929   Downloaded phf_generator v0.13.1
+14:14:47.930   Downloaded rustc-hash v2.1.1
+14:14:47.931   Downloaded static_assertions v1.1.0
+14:14:47.933   Downloaded oxc_syntax v0.95.0
+14:14:47.935   Downloaded phf v0.13.1
+14:14:47.936   Downloaded rustversion v1.0.21
+14:14:47.938   Downloaded unicode-id-start v1.3.1
+14:14:47.941   Downloaded oxc_span v0.95.0
+14:14:47.942   Downloaded unicode-ident v1.0.18
+14:14:47.945   Downloaded phf_macros v0.13.1
+14:14:47.946   Downloaded num-integer v0.1.46
+14:14:47.947   Downloaded oxc_index v4.1.0
+14:14:47.948   Downloaded thiserror v2.0.17
+14:14:47.954   Downloaded owo-colors v4.2.2
+14:14:47.957   Downloaded oxc-miette-derive v2.5.1
+14:14:47.958   Downloaded js-sys v0.3.82
+14:14:47.960   Downloaded oxc_ast_visit v0.95.0
+14:14:47.962   Downloaded oxc_allocator v0.95.0
+14:14:47.965   Downloaded proc-macro2 v1.0.95
+14:14:47.968   Downloaded oxc_ecmascript v0.95.0
+14:14:47.971   Downloaded serde v1.0.219
+14:14:47.974   Downloaded wasm-bindgen-macro-support v0.2.105
+14:14:47.975   Downloaded textwrap v0.16.2
+14:14:47.978   Downloaded memchr v2.7.5
+14:14:47.983   Downloaded oxc_regular_expression v0.95.0
+14:14:47.986   Downloaded unicode-segmentation v1.12.0
+14:14:47.989   Downloaded num-bigint v0.4.6
+14:14:47.994   Downloaded oxc_parser v0.95.0
+14:14:47.999   Downloaded syn v2.0.104
+14:14:48.009   Downloaded unicode-width v0.2.1
+14:14:48.015   Downloaded web-sys v0.3.82
+14:14:48.120     Updating crates.io index
+14:14:48.129  Downloading crates ...
+14:14:48.141   Downloaded dlmalloc v0.2.14
+14:14:48.145   Downloaded rustc-demangle v0.1.28
+14:14:48.147   Downloaded rustc-literal-escaper v0.0.8
+14:14:48.148   Downloaded hashbrown v0.17.1
+14:14:48.156   Downloaded getopts v0.2.24
+14:14:48.157   Downloaded foldhash v0.2.0
+14:14:48.158   Downloaded libc v0.2.191
+14:14:48.223    Compiling compiler_builtins v0.1.160 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/compiler-builtins/compiler-builtins)
+14:14:48.223    Compiling core v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core)
+14:14:48.492    Compiling libc v0.2.191
+14:14:48.871    Compiling std v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std)
+14:14:49.021    Compiling proc-macro2 v1.0.95
+14:14:49.238    Compiling unicode-ident v1.0.18
+14:14:50.188    Compiling quote v1.0.40
+14:14:50.494    Compiling syn v2.0.104
+14:14:55.362    Compiling rustversion v1.0.21
+14:14:56.034    Compiling siphasher v1.0.1
+14:14:56.180    Compiling phf_shared v0.13.1
+14:14:56.382    Compiling thiserror v2.0.17
+14:14:56.659    Compiling owo-colors v4.2.2
+14:14:56.941    Compiling thiserror-impl v2.0.17
+14:14:58.248    Compiling oxc-miette-derive v2.5.1
+14:14:59.770    Compiling fastrand v2.3.0
+14:14:59.894    Compiling phf_generator v0.13.1
+14:15:00.029    Compiling phf v0.13.1
+14:15:00.152    Compiling serde v1.0.219
+14:15:00.330    Compiling oxc_ast_macros v0.95.0
+14:15:00.797    Compiling phf_macros v0.13.1
+14:15:03.354    Compiling autocfg v1.5.0
+14:15:03.828    Compiling wasm-bindgen-shared v0.2.105
+14:15:04.008    Compiling num-traits v0.2.19
+14:15:04.366    Compiling bumpalo v3.19.0
+14:15:04.620    Compiling wasm-bindgen-macro-support v0.2.105
+14:15:07.427    Compiling rustc-std-workspace-core v1.99.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-core)
+14:15:07.451    Compiling alloc v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc)
+14:15:07.532    Compiling unwind v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/unwind)
+14:15:07.579    Compiling cfg-if v1.0.4
+14:15:07.616    Compiling dlmalloc v0.2.14
+14:15:07.835    Compiling rustc-demangle v0.1.28
+14:15:08.558    Compiling rustc-literal-escaper v0.0.8
+14:15:08.647    Compiling wasm-bindgen v0.2.105
+14:15:08.752    Compiling seq-macro v0.3.6
+14:15:09.109    Compiling wasm-bindgen-macro v0.2.105
+14:15:09.303    Compiling coverage-macro v0.1.0 (/vercel/path0/external/anura-browserjs/packages/scramjet/packages/core/rewriter/coverage-macro)
+14:15:09.566 warning: variable does not need to be mutable
+14:15:09.566   --> coverage-macro/src/lib.rs:75:13
+14:15:09.566    |
+14:15:09.566 75 |     let mut findings = Findings::default();
+14:15:09.566    |         ----^^^^^^^^
+14:15:09.566    |         |
+14:15:09.566    |         help: remove this `mut`
+14:15:09.566    |
+14:15:09.566    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+14:15:09.566 
+14:15:09.567 warning: unused variable: `findings`
+14:15:09.567   --> coverage-macro/src/lib.rs:75:9
+14:15:09.567    |
+14:15:09.567 75 |     let mut findings = Findings::default();
+14:15:09.567    |         ^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_findings`
+14:15:09.567    |
+14:15:09.567    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+14:15:09.567 
+14:15:09.586 warning: method `covers` is never used
+14:15:09.586   --> coverage-macro/src/analyze.rs:51:12
+14:15:09.586    |
+14:15:09.586 41 | impl Covered {
+14:15:09.586    | ------------ method in this implementation
+14:15:09.586 ...
+14:15:09.586 51 |     pub fn covers(&self, name: &str) -> bool {
+14:15:09.586    |            ^^^^^^
+14:15:09.586    |
+14:15:09.586    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+14:15:09.586 
+14:15:09.586 warning: fields `missing` and `bad_skips` are never read
+14:15:09.587   --> coverage-macro/src/analyze.rs:67:9
+14:15:09.587    |
+14:15:09.587 66 | pub struct Findings {
+14:15:09.587    |            -------- fields in this struct
+14:15:09.587 67 |     pub missing: Vec<MissingCover>,
+14:15:09.587    |         ^^^^^^^
+14:15:09.587 68 |     pub bad_skips: Vec<BadSkip>,
+14:15:09.587    |         ^^^^^^^^^
+14:15:09.587 
+14:15:09.588 warning: fields `field`, `field_ty`, and `path_label` are never read
+14:15:09.588   --> coverage-macro/src/analyze.rs:73:9
+14:15:09.588    |
+14:15:09.588 72 | pub struct MissingCover {
+14:15:09.588    |            ------------ fields in this struct
+14:15:09.588 73 |     pub field: String,
+14:15:09.588    |         ^^^^^
+14:15:09.588 74 |     pub field_ty: String,
+14:15:09.588    |         ^^^^^^^^
+14:15:09.588 75 |     pub path_label: String,
+14:15:09.594    |         ^^^^^^^^^^
+14:15:09.594    |
+14:15:09.594 note: `field`, `field_ty`, and `path_label` are used in the expansion of the derive macro `Clone`, but this is intentionally ignored during dead code analysis
+14:15:09.594   --> coverage-macro/src/analyze.rs:71:10
+14:15:09.594    |
+14:15:09.594 71 | #[derive(Clone, Debug)]
+14:15:09.594    |          ^^^^^
+14:15:09.594 note: `field`, `field_ty`, and `path_label` are used in the expansion of the derive macro `Debug`, but this is intentionally ignored during dead code analysis
+14:15:09.594   --> coverage-macro/src/analyze.rs:71:17
+14:15:09.594    |
+14:15:09.594 71 | #[derive(Clone, Debug)]
+14:15:09.594    |                 ^^^^^
+14:15:09.594 
+14:15:09.594 warning: fields `field`, `field_ty`, and `site_repr` are never read
+14:15:09.594   --> coverage-macro/src/analyze.rs:80:9
+14:15:09.594    |
+14:15:09.594 79 | pub struct BadSkip {
+14:15:09.594    |            ------- fields in this struct
+14:15:09.594 80 |     pub field: String,
+14:15:09.594    |         ^^^^^
+14:15:09.594 81 |     pub field_ty: String,
+14:15:09.594    |         ^^^^^^^^
+14:15:09.594 82 |     pub site_repr: String,
+14:15:09.594    |         ^^^^^^^^^
+14:15:09.594    |
+14:15:09.594 note: `field`, `field_ty`, and `site_repr` are used in the expansion of the derive macro `Clone`, but this is intentionally ignored during dead code analysis
+14:15:09.594   --> coverage-macro/src/analyze.rs:78:10
+14:15:09.594    |
+14:15:09.594 78 | #[derive(Clone, Debug)]
+14:15:09.594    |          ^^^^^
+14:15:09.594 note: `field`, `field_ty`, and `site_repr` are used in the expansion of the derive macro `Debug`, but this is intentionally ignored during dead code analysis
+14:15:09.594   --> coverage-macro/src/analyze.rs:78:17
+14:15:09.594    |
+14:15:09.594 78 | #[derive(Clone, Debug)]
+14:15:09.594    |                 ^^^^^
+14:15:09.594 
+14:15:09.594 warning: function `analyze` is never used
+14:15:09.594   --> coverage-macro/src/analyze.rs:86:8
+14:15:09.594    |
+14:15:09.594 86 | pub fn analyze(body: &Block, _findings: &mut Findings, graph: &AstGraph) -> Vec<Witness> {
+14:15:09.594    |        ^^^^^^^
+14:15:09.594 
+14:15:09.594 warning: function `analyze_with_helpers` is never used
+14:15:09.594   --> coverage-macro/src/analyze.rs:92:8
+14:15:09.594    |
+14:15:09.594 92 | pub fn analyze_with_helpers(
+14:15:09.594    |        ^^^^^^^^^^^^^^^^^^^^
+14:15:09.594 
+14:15:09.594 warning: function `apply_origin_to_cov` is never used
+14:15:09.594    --> coverage-macro/src/analyze.rs:984:4
+14:15:09.594     |
+14:15:09.595 984 | fn apply_origin_to_cov(
+14:15:09.595     |    ^^^^^^^^^^^^^^^^^^^
+14:15:09.595 
+14:15:09.595 warning: function `lookup` is never used
+14:15:09.595    --> coverage-macro/src/ast_table.rs:925:8
+14:15:09.595     |
+14:15:09.595 925 | pub fn lookup(name: &str) -> Option<&'static NodeDef> {
+14:15:09.595     |        ^^^^^^
+14:15:09.595 
+14:15:09.595 warning: method `lookup` is never used
+14:15:09.595   --> coverage-macro/src/helper_index.rs:72:12
+14:15:09.595    |
+14:15:09.595 71 | impl HelperIndex {
+14:15:09.595    | ---------------- method in this implementation
+14:15:09.595 72 |     pub fn lookup(&self, name: &str) -> Option<&HelperInfo> {
+14:15:09.595    |            ^^^^^^
+14:15:09.595 
+14:15:09.595 warning: associated function `unknown` is never used
+14:15:09.595    --> coverage-macro/src/helper_index.rs:347:12
+14:15:09.595     |
+14:15:09.595 346 | impl Binding {
+14:15:09.595     | ------------ associated function in this implementation
+14:15:09.595 347 |     pub fn unknown() -> Self {
+14:15:09.595     |            ^^^^^^^
+14:15:09.595 
+14:15:09.595 warning: method `get_binding` is never used
+14:15:09.595    --> coverage-macro/src/helper_index.rs:381:12
+14:15:09.595     |
+14:15:09.595 364 | impl OriginMap {
+14:15:09.595     | -------------- method in this implementation
+14:15:09.595 ...
+14:15:09.595 381 |     pub fn get_binding(&self, name: &str) -> Binding {
+14:15:09.595     |            ^^^^^^^^^^^
+14:15:09.595 
+14:15:09.595 warning: fields `child_ty` and `card` are never read
+14:15:09.595   --> coverage-macro/src/witness.rs:17:9
+14:15:09.595    |
+14:15:09.595 14 |     Field {
+14:15:09.595    |     ----- fields in this variant
+14:15:09.595 ...
+14:15:09.595 17 |         child_ty: &'static str,
+14:15:09.595    |         ^^^^^^^^
+14:15:09.595 18 |         card: Cardinality,
+14:15:09.595    |         ^^^^
+14:15:09.595    |
+14:15:09.595 note: `child_ty` and `card` are used in the expansion of the derive macro `Clone`, but this is intentionally ignored during dead code analysis
+14:15:09.595   --> coverage-macro/src/witness.rs:11:10
+14:15:09.595    |
+14:15:09.595 11 | #[derive(Clone, Debug)]
+14:15:09.595    |          ^^^^^
+14:15:09.595 note: `child_ty` and `card` are used in the expansion of the derive macro `Debug`, but this is intentionally ignored during dead code analysis
+14:15:09.595   --> coverage-macro/src/witness.rs:11:17
+14:15:09.595    |
+14:15:09.595 11 | #[derive(Clone, Debug)]
+14:15:09.595    |                 ^^^^^
+14:15:09.595 
+14:15:09.595 warning: method `target_ty` is never used
+14:15:09.595   --> coverage-macro/src/witness.rs:27:8
+14:15:09.595    |
+14:15:09.595 26 | impl Step {
+14:15:09.595    | --------- method in this implementation
+14:15:09.595 27 |     fn target_ty(&self) -> &'static str {
+14:15:09.595    |        ^^^^^^^^^
+14:15:09.595 
+14:15:09.595 warning: function `find_witness` is never used
+14:15:09.596    --> coverage-macro/src/witness.rs:102:8
+14:15:09.596     |
+14:15:09.596 102 | pub fn find_witness(
+14:15:09.596     |        ^^^^^^^^^^^^
+14:15:09.596 
+14:15:09.596 warning: function `bfs_to_ident` is never used
+14:15:09.596    --> coverage-macro/src/witness.rs:384:4
+14:15:09.596     |
+14:15:09.596 384 | fn bfs_to_ident(graph: &AstGraph, start_ty: &'static str) -> Option<Vec<Step>> {
+14:15:09.596     |    ^^^^^^^^^^^^
+14:15:09.596 
+14:15:09.596 warning: function `dfs_witness_through_hints` is never used
+14:15:09.596    --> coverage-macro/src/witness.rs:428:4
+14:15:09.596     |
+14:15:09.596 428 | fn dfs_witness_through_hints(
+14:15:09.596     |    ^^^^^^^^^^^^^^^^^^^^^^^^^
+14:15:09.596 
+14:15:10.668 warning: `coverage-macro` (lib) generated 18 warnings (run `cargo fix --lib -p coverage-macro` to apply 2 suggestions)
+14:15:10.990    Compiling rustc-std-workspace-alloc v1.99.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/rustc-std-workspace-alloc)
+14:15:11.011    Compiling hashbrown v0.17.1
+14:15:11.468    Compiling std_detect v0.1.5 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/std_detect)
+14:15:11.546    Compiling panic_abort v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_abort)
+14:15:11.584    Compiling panic_unwind v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/panic_unwind)
+14:15:13.674    Compiling proc_macro v0.0.0 (/rust/toolchains/nightly-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/proc_macro)
+14:15:15.752    Compiling cfg-if v1.0.1
+14:15:15.777    Compiling allocator-api2 v0.2.21
+14:15:16.206    Compiling unicode-linebreak v0.1.5
+14:15:16.372    Compiling smawk v0.3.2
+14:15:16.462    Compiling unicode-width v0.2.1
+14:15:16.690    Compiling textwrap v0.16.2
+14:15:17.809    Compiling unicode-segmentation v1.12.0
+14:15:18.989    Compiling hashbrown v0.16.0
+14:15:19.133    Compiling oxc-miette v2.5.1
+14:15:19.887    Compiling rustc-hash v2.1.1
+14:15:19.953    Compiling ryu v1.0.20
+14:15:20.140    Compiling castaway v0.2.4
+14:15:20.201    Compiling static_assertions v1.1.0
+14:15:20.238    Compiling itoa v1.0.15
+14:15:20.437    Compiling oxc_data_structures v0.95.0
+14:15:20.505    Compiling oxc_allocator v0.95.0
+14:15:21.164    Compiling compact_str v0.9.0
+14:15:21.421    Compiling oxc_estree v0.95.0
+14:15:21.454    Compiling cow-utils v0.1.3
+14:15:21.765    Compiling oxc_span v0.95.0
+14:15:21.980    Compiling bitflags v2.10.0
+14:15:22.045    Compiling unicode-id-start v1.3.1
+14:15:22.108    Compiling percent-encoding v2.3.2
+14:15:22.211    Compiling nonmax v0.5.5
+14:15:22.575    Compiling oxc_diagnostics v0.95.0
+14:15:23.392    Compiling dragonbox_ecma v0.0.5
+14:15:23.553    Compiling oxc_regular_expression v0.95.0
+14:15:26.065    Compiling oxc_index v4.1.0
+14:15:26.442    Compiling oxc_syntax v0.95.0
+14:15:27.230    Compiling num-integer v0.1.46
+14:15:27.550    Compiling oxc_ast v0.95.0
+14:15:27.668    Compiling num-bigint v0.4.6
+14:15:30.689    Compiling memchr v2.7.5
+14:15:31.853    Compiling once_cell v1.21.3
+14:15:32.969    Compiling oxc_ecmascript v0.95.0
+14:15:34.409    Compiling oxc_parser v0.95.0
+14:15:37.640    Compiling oxc_ast_visit v0.95.0
+14:15:38.817    Compiling oxc v0.95.0
+14:15:38.860    Compiling smallvec v1.15.1
+14:15:39.140    Compiling transform v0.1.0 (/vercel/path0/external/anura-browserjs/packages/scramjet/packages/core/rewriter/transform)
+14:15:39.314    Compiling js-sys v0.3.82
+14:15:42.682    Compiling js v0.1.0 (/vercel/path0/external/anura-browserjs/packages/scramjet/packages/core/rewriter/js)
+14:15:42.829 warning: coverage_checked: `ObjectExpression.properties` (type `ObjectPropertyKind` (Vec)) is not covered on path #0 (return).
+14:15:42.829 This may lead to a runtime escape.
+14:15:42.829 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.829 ({k: location})
+14:15:42.829 
+14:15:42.835 warning: coverage_checked: `Function.params` (type `FormalParameters`) is not covered on path #1 (fall-through).
+14:15:42.836 This may lead to a runtime escape.
+14:15:42.836 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.837 function f([x=location])
+14:15:42.837 
+14:15:42.845 warning: coverage_checked: `ArrowFunctionExpression.params` (type `FormalParameters`) is not covered on path #1 (fall-through).
+14:15:42.846 This may lead to a runtime escape.
+14:15:42.846 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.846 (([x=location]) => {})
+14:15:42.846 
+14:15:42.852 warning: coverage_checked: `ForOfStatement.left` (type `ForStatementLeft`) is not covered on path #0 (fall-through).
+14:15:42.853 This may lead to a runtime escape.
+14:15:42.853 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.853 for(location.#p of 0);
+14:15:42.853 
+14:15:42.857 warning: coverage_checked: `ForInStatement.left` (type `ForStatementLeft`) is not covered on path #0 (fall-through).
+14:15:42.858 This may lead to a runtime escape.
+14:15:42.858 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.858 for(location.#p in 0);
+14:15:42.858 
+14:15:42.881 warning: coverage_checked: `AssignmentExpression.left` (type `AssignmentTarget`) is not covered on path #0 (fall-through).
+14:15:42.882 This may lead to a runtime escape.
+14:15:42.882 Minimal program that can reach this path (may not actually demonstrate the escape):
+14:15:42.882 (location.#p=0)
+14:15:42.882 
+14:15:42.898 warning: unused imports: `AssignmentTargetPropertyIdentifier`, `BindingProperty`, `FormalParameter`, `ObjectPattern`, `PrivateIdentifier`, `ReturnStatement`, `ThisExpression`, and `VariableDeclarator`
+14:15:42.898   --> js/src/visitor.rs:8:29
+14:15:42.898    |
+14:15:42.898  8 |         AssignmentTargetProperty, AssignmentTargetPropertyIdentifier, BindingPattern,
+14:15:42.898    |                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+14:15:42.898  9 |         BindingPatternKind, BindingProperty, CallExpression, ComputedMemberExpression,
+14:15:42.899    |                             ^^^^^^^^^^^^^^^
+14:15:42.899 10 |         DebuggerStatement, ExportAllDeclaration, ExportNamedDeclaration, Expression, ForStatement,
+14:15:42.899 11 |         ForStatementInit, ForStatementLeft, FormalParameter, FunctionBody, IdentifierReference,
+14:15:42.899    |                                             ^^^^^^^^^^^^^^^
+14:15:42.899 12 |         ImportDeclaration, ImportExpression, MemberExpression, MetaProperty, NewExpression,
+14:15:42.899 13 |         ObjectAssignmentTarget, ObjectExpression, ObjectPattern, ObjectPropertyKind,
+14:15:42.901    |                                                   ^^^^^^^^^^^^^
+14:15:42.901 14 |         PrivateIdentifier, PropertyKey, ReturnStatement, SimpleAssignmentTarget, Statement,
+14:15:42.901    |         ^^^^^^^^^^^^^^^^^               ^^^^^^^^^^^^^^^
+14:15:42.902 15 |         StringLiteral, ThisExpression, UnaryExpression, UnaryOperator, UpdateExpression,
+14:15:42.902    |                        ^^^^^^^^^^^^^^
+14:15:42.902 16 |         VariableDeclaration, VariableDeclarationKind, VariableDeclarator,
+14:15:42.902    |                                                       ^^^^^^^^^^^^^^^^^^
+14:15:42.902    |
+14:15:42.902    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+14:15:42.902 
+14:15:43.130 warning: variable does not need to be mutable
+14:15:43.131    --> js/src/visitor.rs:180:14
+14:15:43.131     |
+14:15:43.131 180 |                     let mut target;
+14:15:43.131     |                         ----^^^^^^
+14:15:43.131     |                         |
+14:15:43.131     |                         help: remove this `mut`
+14:15:43.131     |
+14:15:43.132     = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+14:15:43.132 
+14:15:43.190 warning: variant `SetRealmFn` is never constructed
+14:15:43.191   --> js/src/rewrite.rs:33:2
+14:15:43.191    |
+14:15:43.191 17 | pub(crate) enum RewriteType<'alloc: 'data, 'data> {
+14:15:43.191    |                 ----------- variant in this enum
+14:15:43.191 ...
+14:15:43.191 33 |     SetRealmFn,
+14:15:43.191    |     ^^^^^^^^^^
+14:15:43.191    |
+14:15:43.192    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+14:15:43.192 
+14:15:43.193 warning: method `rewrite_ident` is never used
+14:15:43.194   --> js/src/visitor.rs:72:5
+14:15:43.194    |
+14:15:43.194 51 | / impl<'data, E> Visitor<'_, 'data, E>
+14:15:43.194 52 | | where
+14:15:43.194 53 | |     E: UrlRewriter,
+14:15:43.195    | |___________________- method in this implementation
+14:15:43.195 ...
+14:15:43.195 72 |       fn rewrite_ident(&mut self, name: &Atom, span: Span) {
+14:15:43.195    |          ^^^^^^^^^^^^^
+14:15:43.195 
+14:15:43.614 warning: `js` (lib) generated 4 warnings (run `cargo fix --lib -p js` to apply 2 suggestions)
+14:15:44.166    Compiling web-sys v0.3.82
+14:15:44.897    Compiling wasm v0.1.0 (/vercel/path0/external/anura-browserjs/packages/scramjet/packages/core/rewriter/wasm)
+14:15:44.941 warning: unused import: `WasmUrlRewriter`
+14:15:44.941   --> wasm/src/lib.rs:10:18
+14:15:44.941    |
+14:15:44.941 10 | use crate::jsr::{WasmUrlRewriter, get_url_rewriter, scramtag};
+14:15:44.941    |                  ^^^^^^^^^^^^^^^
+14:15:44.941    |
+14:15:44.941    = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+14:15:44.941 
+14:15:44.942 warning: unused imports: `get_obj` and `get_str`
+14:15:44.942   --> wasm/src/jsr.rs:14:3
+14:15:44.942    |
+14:15:44.942 14 |      get_obj, get_str, set_obj,
+14:15:44.942    |      ^^^^^^^  ^^^^^^^
+14:15:44.942 
+14:15:45.023 warning: function `get_obj` is never used
+14:15:45.023   --> wasm/src/lib.rs:22:4
+14:15:45.023    |
+14:15:45.024 22 | fn get_obj(obj: &JsValue, k: &'static str) -> Result<JsValue> {
+14:15:45.024    |    ^^^^^^^
+14:15:45.024    |
+14:15:45.024    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+14:15:45.024 
+14:15:59.920 warning: `wasm` (lib) generated 3 warnings (run `cargo fix --lib -p wasm` to apply 2 suggestions)
+14:15:59.920     Finished `release` profile [optimized + full debuginfo] target(s) in 1m 12s
+14:16:00.159 error: failed to parse code section
+14:16:00.159   caused by found type anyref
+14:16:00.159   caused by expected type i32
+14:16:00.159   caused by The input WebAssembly is invalid
+14:16:00.159 
+14:16:00.180  ELIFECYCLE  Command failed with exit code 1.
+14:16:00.200 make: *** [Makefile:142: external/anura-browserjs/packages/chrome/dist/index.html] Error 1
+14:16:00.205 Error: [BUILD_UTILS_SPAWN_2] Command "bash vercel-build.sh" exited with 2
+world fuking record of logs length lol
