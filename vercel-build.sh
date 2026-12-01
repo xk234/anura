@@ -12,6 +12,8 @@ export PATH="$HOME/.cargo/bin:$PATH"
 rustup toolchain install stable --profile minimal
 rustup default stable
 rustup target add wasm32-unknown-unknown
+rustup toolchain install nightly --profile minimal --component rust-src --target wasm32-unknown-unknown
+rustup component add rust-src --toolchain nightly
 
 echo "==> Preparing build utilities"
 mkdir -p .cf-bin
