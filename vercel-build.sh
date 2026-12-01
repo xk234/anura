@@ -30,6 +30,11 @@ rustc --version
 cargo --version
 jq --version
 
+echo "==> Installing the pnpm version required by Anura BrowserJS"
+npm install --prefix "$HOME/.local" --no-save pnpm@10.12.1
+export PATH="$HOME/.local/node_modules/.bin:$PATH"
+pnpm --version
+
 echo "==> Updating submodules"
 git submodule update --init --recursive
 
