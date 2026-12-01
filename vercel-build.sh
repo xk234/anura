@@ -2,7 +2,7 @@
 set -Eeuo pipefail
 
 echo "==> Installing native WebAssembly build tools"
-dnf install -y clang lld jq
+dnf install -y clang lld jq wget
 
 echo "==> Installing Rust and the WebAssembly target"
 if ! command -v rustup >/dev/null 2>&1; then
